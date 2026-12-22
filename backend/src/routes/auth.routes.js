@@ -37,11 +37,6 @@ router.post(
 
 router.post("/logout", logout);
 
-console.log("AUTH DEBUG:", {
-    authenticate: typeof authenticate,
-    getCurrentUser: typeof getCurrentUser
-});
-
 // GET /api/auth/me
 router.get(
     "/me",
